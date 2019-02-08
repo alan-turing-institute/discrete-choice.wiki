@@ -19,7 +19,6 @@ data: # Labels of the raw input data, for example list of fields in a csv file
   - time_by_cycle
   - transfers_bus
   - transfers_tram
-data_file: './transport_survey.csv' # Location of the data file
 variables: # The observed variables in the logit model
   - cost/income
   - time
