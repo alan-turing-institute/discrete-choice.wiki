@@ -1,1 +1,1 @@
-Welcome to the ALOGIT-Python wiki!
+Welcome to the discrete-choice wiki!
